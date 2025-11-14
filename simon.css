@@ -1,0 +1,39 @@
+body {
+    text-align: center;
+}
+
+#container {
+    height: 500px;
+    width: 500px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    border: 2px solid black;
+}
+
+#orange {
+    background-color: orange;
+}
+
+#blue {
+    background-color: blue;
+}
+
+#green {
+    background-color: green;
+}
+
+#yellow {
+    background-color: yellow;
+}
+
+.flash {
+    background-color: white !important;
+}
